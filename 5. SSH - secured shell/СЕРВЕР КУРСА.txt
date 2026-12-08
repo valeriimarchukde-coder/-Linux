@@ -1,0 +1,3 @@
+ssh ec2-user@linux.itcareerhub.de
+
+cd /opt/040926-pmt/

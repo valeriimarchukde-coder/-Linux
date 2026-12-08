@@ -1,0 +1,16 @@
+
+Filesystem                Size      Used Available Use% Mounted on
+/dev/root                 5.0G      1.5G      3.5G  31% /
+devtmpfs                116.3M         0    116.3M   0% /dev
+pwd
+   0 cd /
+   1 vi /tmp/file.txt
+   2 df -h | head -n 3 >> /tmp/file.txt 
+   3 chmod 030 /tmp/file.txt 
+   4 touch /myfirstbashscript.sh
+   5 chmod +x /myfirstbashscript.sh 
+   6 USER="Yarik"
+   7 ls -al
+   8 echo 'pwd' >> /myfirstbashscript.sh 
+   9 cat /myfirstbashscript.sh >> /tmp/file.txt 
+  10 history >> /tmp/file.txt 

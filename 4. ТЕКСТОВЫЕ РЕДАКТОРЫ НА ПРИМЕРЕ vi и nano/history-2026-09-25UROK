@@ -1,0 +1,64 @@
+   0 vi test-file.txt
+   1 ls -al
+   2 vi test-file.txt 
+   3 vi
+   4 vi test
+   5 ls -al
+   6 vi bench.py 
+   7 nano test-file.txt 
+   8 ls -al /home/
+   9 nano
+  10 ls -al
+  11 nano test-1.txt 
+  12 which vi
+  13 ls -al /usr/bin/vi
+  14 ls -alh /usr/bin/vi
+  15 ls -alh /usr/bin/nano
+  16 ls -alh /bin/busybox
+  17 clear
+  18 df
+  19 df -h
+  20 df -h | grep "root"
+  21 df -h | grep -v "root"
+  22 df -h | grep "/"
+  23 df -h | grep -w "/"
+  24 df -h | grep -w "/" | awk '{print $5}'
+  25 df -h | grep -w "/" | awk '{print $5}' | sed 's/%//g'
+  26 df -h | grep -w "/" | awk '{print $5}' | sed "s/%//g"
+  27 cat /etc/group
+  28 cat /etc/passwd
+  29 cat /etc/passwd | awk -F ":" '{print "User= "$1"  "Home dir= "$6}'
+  30 clear
+  31 cat /etc/passwd | awk -F ":" '{print "User= "$1"  ""Home dir= "$6}'
+  32 cat /etc/passwd | awk -F ":" '{print "User= "$1"  ""Home dir= "$6}' >> users.txt
+  33 ls -al
+  34 cat users.txt 
+  35 awk -F ":" '{print "User= "$1"  ""Home dir= "$6}' /etc/passwd 
+  36 cat /etc/passwd
+  37 cat /etc/group
+  38 df -h
+  39 df -h | sed 's/%/$/g'
+  40 ls -al
+  41 chmod +x demo_tail.sh 
+  42 ./demo_tail.sh 
+  43 ls -al
+  44 cat File.txt 
+  45 sed '/^S/d' File.txt 
+  46 sed '/^$/d' File.txt 
+  47 cat File.txt 
+  48 sed -i '/^$/d' File.txt 
+  49 cat File.txt 
+  50 sed 's/UTC/TEST/g' File.txt
+  51 sed 's/:/-/g' File.txt
+  52 cat File.txt 
+  53 sed -i 's/:/-/g' File.txt
+  54 cat File.txt 
+  55 sed -i 's/-/:/g' File.txt
+  56 cat File.txt 
+  57 sed -i 's/:/-/' File.txt
+  58 cat File.txt 
+  59 sed -i 's/:/-/g' File.txt
+  60 cat File.txt 
+  61 sed -i 's/-/:/' File.txt
+  62 cat File.txt 
+  63 history >> history-2026-09-25

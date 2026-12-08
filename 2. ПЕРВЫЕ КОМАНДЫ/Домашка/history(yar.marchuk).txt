@@ -1,0 +1,19 @@
+   0 clear
+   1 ls -al
+   2 cd /
+   3 ls -al
+   4 mkdir /home/animals
+   5 mkdir /home/animals/dogs /home/animals/cats /home/animals/fish
+   6 ls -al /home/animals/
+   7 touch /home/animals/dogs/pluto /home/animals/cats/garfield /home/animals/fish/nemo
+   8 ls -al /home/animals/dogs/
+   9 touch /tmp/adam
+  10 ls -al /tmp/
+  11 mkdir /home/humans
+  12 cp /tmp/adam /home/humans/
+  13 touch /tmp/evA
+  14 ls -al /tmp/
+  15 mv /tmp/evA /opt/eve
+  16 mv /opt/eve /home/humans/
+  17 ls -al /home/humans/
+  18 history > /tmp/history.txt && export_file /tmp/history.txt

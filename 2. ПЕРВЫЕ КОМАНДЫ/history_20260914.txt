@@ -1,0 +1,83 @@
+   0 ls -al
+   1 ls -al /
+   2 clear
+   3 ls -al
+   4 ls -al /
+   5 clear
+   6 ls
+   7 ls -al
+   8 ls --help
+   9 ls -al /
+  10 ls -al /dev
+  11 ls -la
+  12 pwd
+  13 cd /home
+  14 cd /opt/
+  15 cd /usr/local/lib/
+  16 cd
+  17 ls -al
+  18 mkdir DIR
+  19 ls -al
+  20 mkdir /home/FOLDER
+  21 cd /home/
+  22 pwd
+  23 ls -al
+  24 ls -al FOLDER/
+  25 ls -al /root/DIR/
+  26 cd 
+  27 ls -al /opt/
+  28 mkdir /opt/Dir1/Dir2/Dir3
+  29 mkdir -p /opt/Dir1/Dir2/Dir3
+  30 ls -al /opt/
+  31 ls -al /opt/Dir1/
+  32 ls -al /opt/Dir1/Dir2/
+  33 ls -al /opt/Dir1/Dir2/Dir3/
+  34 ls -al 
+  35 ls -alh 
+  36 touch /opt/Dir1/Dir2/Dir3/File1
+  37 ls -al /opt/Dir1/Dir2/Dir3/
+  38 cp readme.txt /home/FOLDER/
+  39 ls -al /home/FOLDER/
+  40 cp readme.txt /home/FOLDER/README.txt
+  41 ls -al /home/FOLDER/
+  42 mv /home/FOLDER/readme.txt /opt/Dir1/
+  43 ls -al /home/FOLDER/
+  44 ls -al /opt/Dir1/
+  45 mv /opt/Dir1/readme.txt /opt/Dir1/Readme.txt
+  46 ls -al
+  47 mv readme.txt REadme.txt
+  48 ls -al /opt/Dir1/
+  49 rm -rf /opt/Dir1/
+  50 ls -al /opt/
+  51 cp --help
+  52 mv --help
+  53 ls -al /home/
+  54 ls -al /home/FOLDER/
+  55 mv /home/FOLDER/ /opt/
+  56 ls -al /opt/
+  57 ls -al /opt/FOLDER/
+  58 ls -al /home/
+  59 clear 
+  60 whoami 
+  61 tree /opt/
+  62 mkdir /opt/Folder2
+  63 tree /opt/
+  64 history 
+  65 ls -al /usr/local/bin/
+  66 ls -al
+  67 touch file.txt
+  68 touch file2.txt file3.txt
+  69 ls -al
+  70 cd *.txt  /opt/Folder2/
+  71 cp *.txt  /opt/Folder2/
+  72 ls -al /opt/Folder2/
+  73 history !23
+  74 history 23
+  75 history --help
+  76 clear
+  77 date
+  78 cal
+  79 cal 2026
+  80 cal 1970
+  81 cal 2030
+  82 history >> history_20260914.txt
